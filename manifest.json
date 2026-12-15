@@ -1,0 +1,23 @@
+{
+  "name": "भीतर का कुरुक्षेत्र — निखिल व्यास",
+  "short_name": "भीतर का कुरुक्षेत्र",
+  "description": "मानव स्वभाव के 30 अटल नियम और स्वयं पर विजय की यात्रा (भाग 1)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#121f2d",
+  "theme_color": "#121f2d",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
