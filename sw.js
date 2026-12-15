@@ -1,4 +1,4 @@
-const CACHE_NAME = "bhitar-kurukshetra-v1";
+const CACHE_NAME = "bhitar-kurukshetra-v2";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png", "./favicon.ico"];
 
 self.addEventListener("install", (e) => {
